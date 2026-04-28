@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Bicicleta - Pasión sobre ruedas</title>
+</head>
+<body>
+
+    <header style="background-color: #f4f4f4; padding: 20px; text-align: center;">
+        <h1 style="color: #2c3e50;">Mundo Bicicleta</h1>
+        <p>Tu portal favorito para conocer todo sobre el ciclismo, su historia y los mejores lugares para pedalear.</p>
+    </header>
+
+    <nav style="background-color: #333; padding: 10px;">
+        <ul style="list-style: none; display: flex; justify-content: center; gap: 20px;">
+            <li><a href="#historia" style="color: white; text-decoration: none;" title="Ir a Historia">Historia</a></li>
+            <li><a href="#modelos" style="color: white; text-decoration: none;" title="Ver Modelos">Modelos</a></li>
+            <li><a href="#lugares" style="color: white; text-decoration: none;" title="Explorar Lugares">Lugares</a></li>
+            <li><a href="#recursos" style="color: white; text-decoration: none;" title="Recursos útiles">Recursos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <section id="historia">
+            <h2>Historia de la Bicicleta</h2>
+            <p>La bicicleta ha evolucionado desde la "máquina de correr" de 1817 hasta las modernas máquinas de carbono de hoy en día.</p>
+            <img src="imagenes/bici.jpg" alt="Imagen histórica de la primera bicicleta" width="400" height="200" title="Evolución de la bicicleta">
+            <p>Puedes leer más sobre esto en la <a href="https://es.wikipedia.org/wiki/Bicicleta" target="_blank" rel="noopener" title="Wikipedia - Bicicleta">enciclopedia libre</a>.</p>
+        </section>
+
+        <hr>
+
+        <section id="modelos">
+            <h2>Modelos de Bicicletas</h2>
+            <ul>
+                <li>Bicicletas de Montaña (MTB)</li>
+                <li>Bicicletas de Ruta</li>
+                <li>Bicicletas Urbanas</li>
+                <li>Bicicletas Eléctricas</li>
+            </ul>
+            <div style="display: flex; gap: 10px;">
+                <img src="imagenes/bdm.jpg" alt="Bicicleta de montaña" title="Modelo MTB">
+                <img src="imagenes/bdc" alt="Bicicleta de carrera" title="Modelo Ruta">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="lugares">
+            <h2>Mejores Lugares para montar</h2>
+            <ol>
+                <li>Parques metropolitanos locales</li>
+                <li>Rutas de montaña en la sierra</li>
+                <li>Ciclovías costeras</li>
+            </ol>
+            <p>Descarga nuestro mapa de rutas aquí:</p>
+            <a href="recursos/ruta_ciclista.pdf" download="Mapa_Rutas_2026.pdf" title="Descargar mapa en PDF">Descargar Guía de Rutas (PDF)</a>
+        </section>
+
+        <hr>
+
+        <section id="recursos">
+            <h2>Recursos y Etiquetas HTML</h2>
+            <p>Enlaces externos educativos:</p>
+            <a href="https://www.worldbicyclerelief.org" target="_blank">World Bicycle Relief</a>
+            
+            <h3>Lista de descripción de recursos</h3>
+            <dl>
+                <dt>Cascos</dt>
+                <dd>Elemento esencial de seguridad para todo ciclista.</dd>
+                <dt>Luces</dt>
+                <dd>Necesarias para la visibilidad en rutas nocturnas.</dd>
+            </dl>
+
+            <h3>Tabla de Atributos HTML utilizados</h3>
+            <table border="1" style="width: 100%; border-collapse: collapse;">
+                <thead style="background-color: #eee;">
+                    <tr>
+                        <th>Etiqueta</th>
+                        <th>Atributo</th>
+                        <th>Función</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>&lt;a&gt;</td>
+                        <td>href</td>
+                        <td>Define la dirección del enlace.</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;img&gt;</td>
+                        <td>alt</td>
+                        <td>Texto alternativo si la imagen no carga.</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;a&gt;</td>
+                        <td>download</td>
+                        <td>Permite descargar el archivo en lugar de abrirlo.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer style="background-color: #2c3e50; color: white; padding: 20px; text-align: center; margin-top: 30px;">
+        <p>Contacto: info@mundobicicleta.com</p>
+        <p>Envianos un correo: <a href="mailto:info@mundobicicleta.com" style="color: #3498db;">Escríbenos aquí</a></p>
+        <p>&copy; 2026 Mundo Bicicleta - Creado por Dayhan De los Santos Diaz</p>
+    </footer>
+
+</body>
+</html>
